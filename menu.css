@@ -1,0 +1,131 @@
+#section02 h1{
+    
+    font-family: "Playfair Display" , "Serif";
+    font-size: 48px;
+    font-weight: 100;
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+}
+#cardapio{
+    width: 60%;
+    margin: auto;
+    position: relative;
+}
+
+.p1{ color: grey;}
+
+#section02 h2{
+    font-family: "Playfair Display" , "Serif";
+    font-size: 21px;
+    margin-bottom: 5px;
+    padding: 20px;
+    text-transform: uppercase;
+    font-style: italic;
+    position: relative;
+    margin: 50px;
+    text-align: center;
+}
+#section01{ height: 78vh;
+    position: relative;
+background-image: url(imagens/header-bg.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;}
+
+ul{ padding: 0;}
+
+#logo img{ width: 66.81px;
+height: 79.38px;}
+
+#logo{ width: 20%;
+    vertical-align: middle;
+    padding: 1%;}
+
+.gold{ color: rgba(139, 139, 12, 0.87);}
+/* TÍTULO */
+.texto h1{
+    font-size: 60px;
+}
+/* FRASE */
+.textp p{
+    font-size: 18px;
+
+}
+p{
+    color: gray;
+    font-family: "Roboto" , sans-serif ;
+    padding: 8px 0px 0px;
+    margin: 0px;
+}
+
+/* TEXTO EM CIMA*/
+.texto{
+    position: absolute;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center
+}
+
+.hr1{
+    width: 22%;
+    position: absolute;
+    color: gray;
+    opacity: 70%;
+    position: absolute;
+    top: 47%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+#section01 h1{
+    color: gray;
+    font-family: "Playfair Display" , "Serif";
+    font-size: 72px;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    letter-spacing: 10px;
+}
+#fine{position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+color: white;
+font-size: 18px;}
+
+#menu area{
+    background-image: url(imagens/go-down.png);
+    height: 78vh;
+    position: relative;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+header li{ 
+    display: inline-block;
+    width: 7%;}
+
+ul{ padding: 0;}
+*{ box-sizing: border-box;
+    margin: 0;
+    font-family: "Roboto", sans-serif;}
+    
+ header{text-align: center;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    margin-bottom: 2%;}
+    
+ #section01{ height: 78vh;
+        position: relative;
+    background-image: url(imagens/header-bg.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;}
+    
+    
